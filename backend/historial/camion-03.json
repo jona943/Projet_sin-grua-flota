@@ -1,0 +1,63 @@
+{
+  "unidad_id": "camion-03",
+  "nombre": "Camión 03",
+  "placas": "TX-103-C",
+  "modelo": "International LT",
+  "anio": 2021,
+  "kilometraje_actual": 272100,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 17500,
+  "historial": [
+    {
+      "id": "camion-03-mnt-01",
+      "fecha": "2026-05-16",
+      "kilometraje_servicio": 244900,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 7200,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Arturo Delgado",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-08-14",
+      "proximo_servicio_km": 259900
+    },
+    {
+      "id": "camion-03-mnt-02",
+      "fecha": "2026-08-03",
+      "kilometraje_servicio": 259400,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de baterías",
+        "Limpieza de terminales",
+        "Reemplazo de relevador de arranque"
+      ],
+      "costo_mxn": 7850,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Arranque lento en madrugada; dos baterías con celdas por debajo de 11.8 V.",
+      "proximo_servicio_fecha": "2026-11-01",
+      "proximo_servicio_km": 274400
+    },
+    {
+      "id": "camion-03-mnt-03",
+      "fecha": "2026-11-05",
+      "kilometraje_servicio": 268500,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 3750,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2027-02-03",
+      "proximo_servicio_km": 283500
+    }
+  ]
+}

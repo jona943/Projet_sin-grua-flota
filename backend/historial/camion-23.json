@@ -1,0 +1,97 @@
+{
+  "unidad_id": "camion-23",
+  "nombre": "Camión 23",
+  "placas": "TX-123-E",
+  "modelo": "Isuzu Forward 800",
+  "anio": 2025,
+  "kilometraje_actual": 132600,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 13500,
+  "historial": [
+    {
+      "id": "camion-23-mnt-01",
+      "fecha": "2025-12-20",
+      "kilometraje_servicio": 83900,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 4200,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Arturo Delgado",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2026-03-20",
+      "proximo_servicio_km": 98900
+    },
+    {
+      "id": "camion-23-mnt-02",
+      "fecha": "2026-03-15",
+      "kilometraje_servicio": 94400,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 4950,
+      "taller": "Taller Central Norte",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2026-06-13",
+      "proximo_servicio_km": 109400
+    },
+    {
+      "id": "camion-23-mnt-03",
+      "fecha": "2026-05-16",
+      "kilometraje_servicio": 107000,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de balatas",
+        "Reemplazo de fusible",
+        "Ajuste de matracas"
+      ],
+      "costo_mxn": 7650,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Desgaste acelerado en eje delantero por ruta con pendientes; fusible de luces auxiliares fundido.",
+      "proximo_servicio_fecha": "2026-08-14",
+      "proximo_servicio_km": 122000
+    },
+    {
+      "id": "camion-23-mnt-04",
+      "fecha": "2026-08-01",
+      "kilometraje_servicio": 121700,
+      "tipo": "preventivo",
+      "servicios": [
+        "Mantenimiento de sistema de enfriamiento",
+        "Cambio de anticongelante",
+        "Revisión de mangueras"
+      ],
+      "costo_mxn": 3900,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Radiador limpio, termostato operando en rango normal (85-92 °C).",
+      "proximo_servicio_fecha": "2026-10-30",
+      "proximo_servicio_km": 136700
+    },
+    {
+      "id": "camion-23-mnt-05",
+      "fecha": "2026-11-01",
+      "kilometraje_servicio": 131000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 3650,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Luis Hernández",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro.",
+      "proximo_servicio_fecha": "2027-01-30",
+      "proximo_servicio_km": 146000
+    }
+  ]
+}
