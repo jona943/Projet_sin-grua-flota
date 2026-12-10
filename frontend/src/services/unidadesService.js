@@ -1,14 +1,14 @@
-import { MOCK_UNIDADES } from "../data/mockUnidades";
+import { apiFetch } from "../config/api";
 
 const DEMO_PIN = "1234";
 
-export function listarUnidades() {
-  return Object.values(MOCK_UNIDADES);
+export async function listarUnidades() {
+  return apiFetch("/api/unidades");
 }
 
-export function obtenerUnidadPorId(unidadId) {
+export async function obtenerUnidadPorId(unidadId) {
   if (!unidadId) return null;
-  return MOCK_UNIDADES[unidadId] || null;
+  return apiFetch(`/api/unidades/${encodeURIComponent(unidadId)}`);
 }
 
 export function validarPinOperador(pin) {

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect, useCallback } from "react";
 import {
   listarUnidades,
   obtenerUnidadPorId,
@@ -16,15 +16,13 @@ import TriajeSintomas from "./TriajeSintomas";
 import ReporteDirecto from "./ReporteDirecto";
 import ResultadoReporte from "./ResultadoReporte";
 
-function obtenerUnidadInicialDesdeUrl() {
-  const params = new URLSearchParams(window.location.search);
-  return obtenerUnidadPorId(params.get("unidad"));
-}
-
 export default function OperadorPage() {
-  const unidades = listarUnidades();
+  const [unidades, setUnidades] = useState([]);
+  const [cargando, setCargando] = useState(true);
+  const [guardando, setGuardando] = useState(false);
+  const [errorApi, setErrorApi] = useState("");
 
-  const [unidadActiva, setUnidadActiva] = useState(obtenerUnidadInicialDesdeUrl);
+  const [unidadActiva, setUnidadActiva] = useState(null);
   const [autenticado, setAutenticado] = useState(false);
   const [pin, setPin] = useState("");
   const [kilometraje, setKilometraje] = useState("");
@@ -37,12 +35,75 @@ export default function OperadorPage() {
   const [fotoPreview, setFotoPreview] = useState(null);
   const [resultado, setResultado] = useState(null);
 
-  const abrirUnidad = (id) => {
-    setUnidadActiva(obtenerUnidadPorId(id));
+  const cargarUnidades = useCallback(async () => {
+    setCargando(true);
+    setErrorApi("");
+    try {
+      const lista = await listarUnidades();
+      setUnidades(lista);
+
+      const params = new URLSearchParams(window.location.search);
+      const idUrl = params.get("unidad");
+      if (idUrl) {
+        const encontrada = lista.find((u) => u.unidad_id === idUrl) || null;
+        if (encontrada) {
+          setUnidadActiva(encontrada);
+        }
+      }
+    } catch (err) {
+      setErrorApi(err.message || "No se pudieron cargar las unidades.");
+    } finally {
+      setCargando(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    let activo = true;
+    listarUnidades()
+      .then((lista) => {
+        if (!activo) return;
+        setUnidades(lista);
+        const params = new URLSearchParams(window.location.search);
+        const idUrl = params.get("unidad");
+        if (idUrl) {
+          const encontrada = lista.find((u) => u.unidad_id === idUrl) || null;
+          if (encontrada) {
+            setUnidadActiva(encontrada);
+          }
+        }
+      })
+      .catch((err) => {
+        if (!activo) return;
+        setErrorApi(err.message || "No se pudieron cargar las unidades.");
+      })
+      .finally(() => {
+        if (activo) setCargando(false);
+      });
+
+    return () => {
+      activo = false;
+    };
+  }, []);
+
+  const abrirUnidad = async (id) => {
+    const local = unidades.find((u) => u.unidad_id === id);
+    let seleccionada = local || null;
+
+    if (!seleccionada) {
+      try {
+        seleccionada = await obtenerUnidadPorId(id);
+      } catch (err) {
+        setErrorApi(err.message || "No se pudo cargar la unidad.");
+        return;
+      }
+    }
+
+    setUnidadActiva(seleccionada);
     setAutenticado(false);
     setPin("");
     setKilometraje("");
     setErrorAuth("");
+    setErrorApi("");
     setModoDirecto(false);
     setPaso(1);
     setFotoPreview(null);
@@ -69,15 +130,39 @@ export default function OperadorPage() {
     setFotoPreview(URL.createObjectURL(archivo));
   };
 
-  const registrarDictamen = (dictamen) => {
-    const registro = crearReporte({
-      unidad: unidadActiva,
-      kilometraje,
-      tieneFoto: Boolean(fotoPreview),
-      dictamen,
-    });
-    setResultado({ ...registro, fotoUrl: fotoPreview });
-    setPaso(3);
+  const registrarDictamen = async (dictamen) => {
+    if (guardando) return;
+    setGuardando(true);
+    setErrorApi("");
+    try {
+      const registro = await crearReporte({
+        unidad: unidadActiva,
+        kilometraje,
+        tieneFoto: Boolean(fotoPreview),
+        dictamen,
+      });
+
+      const kmNuevo = Number(kilometraje);
+      if (kmNuevo > Number(unidadActiva.kilometraje_actual)) {
+        setUnidadActiva((prev) =>
+          prev ? { ...prev, kilometraje_actual: kmNuevo } : prev
+        );
+        setUnidades((prev) =>
+          prev.map((u) =>
+            u.unidad_id === unidadActiva.unidad_id
+              ? { ...u, kilometraje_actual: kmNuevo }
+              : u
+          )
+        );
+      }
+
+      setResultado({ ...registro, fotoUrl: fotoPreview });
+      setPaso(3);
+    } catch (err) {
+      setErrorApi(err.message || "No se pudo guardar el reporte.");
+    } finally {
+      setGuardando(false);
+    }
   };
 
   const seleccionarSintoma = (id) => {
@@ -103,6 +188,7 @@ export default function OperadorPage() {
     setNotaExtra("");
     setFotoPreview(null);
     setResultado(null);
+    setErrorApi("");
   };
 
   return (
@@ -128,12 +214,30 @@ export default function OperadorPage() {
       </header>
 
       <main className="flex-1 max-w-3xl w-full mx-auto px-5 py-10">
-        {!unidadActiva && (
-          <SelectorUnidadesQr
-            unidades={unidades}
-            onAbrirUnidad={abrirUnidad}
-          />
+        {errorApi && (
+          <div className="mb-6 rounded-lg border border-red-200 bg-red-50 px-4 py-3 flex items-center justify-between gap-4 text-xs text-[#FF3B30]">
+            <span>{errorApi}</span>
+            <button
+              type="button"
+              onClick={cargarUnidades}
+              className="font-medium underline shrink-0"
+            >
+              Reintentar
+            </button>
+          </div>
         )}
+
+        {!unidadActiva &&
+          (cargando ? (
+            <p className="text-sm text-neutral-400 py-12 text-center">
+              Cargando unidades desde el servidor...
+            </p>
+          ) : (
+            <SelectorUnidadesQr
+              unidades={unidades}
+              onAbrirUnidad={abrirUnidad}
+            />
+          ))}
 
         {unidadActiva && !autenticado && (
           <AccesoUnidadForm
@@ -156,6 +260,12 @@ export default function OperadorPage() {
               </span>
               <span className="font-mono">{unidadActiva.placas}</span>
             </div>
+
+            {guardando && (
+              <p className="text-xs text-neutral-500 text-center">
+                Guardando reporte en el servidor...
+              </p>
+            )}
 
             {paso === 3 && resultado ? (
               <ResultadoReporte

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect, useCallback } from "react";
 import {
   listarReportes,
   marcarReporteAtendido,
@@ -14,15 +14,67 @@ import FiltrosCola from "./FiltrosCola";
 import ReporteItem from "./ReporteItem";
 
 export default function ColaTallerPage() {
-  const [reportes, setReportes] = useState(listarReportes);
+  const [reportes, setReportes] = useState([]);
   const [filtro, setFiltro] = useState("pendientes");
+  const [cargando, setCargando] = useState(true);
+  const [errorApi, setErrorApi] = useState("");
 
-  const marcarAtendido = (folio) => {
-    setReportes(marcarReporteAtendido(folio));
+  const cargarReportes = useCallback(async () => {
+    setCargando(true);
+    setErrorApi("");
+    try {
+      const lista = await listarReportes();
+      setReportes(lista);
+    } catch (err) {
+      setErrorApi(err.message || "No se pudieron cargar los reportes.");
+    } finally {
+      setCargando(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    let activo = true;
+    listarReportes()
+      .then((lista) => {
+        if (activo) setReportes(lista);
+      })
+      .catch((err) => {
+        if (activo) {
+          setErrorApi(err.message || "No se pudieron cargar los reportes.");
+        }
+      })
+      .finally(() => {
+        if (activo) setCargando(false);
+      });
+
+    return () => {
+      activo = false;
+    };
+  }, []);
+
+  const marcarAtendido = async (folio) => {
+    setErrorApi("");
+    try {
+      const actualizado = await marcarReporteAtendido(folio);
+      setReportes((prev) =>
+        prev.map((r) => (r.folio === folio ? actualizado : r))
+      );
+    } catch (err) {
+      setErrorApi(err.message || "No se pudo actualizar el reporte.");
+    }
   };
 
-  const reiniciarDemo = () => {
-    setReportes(reiniciarReportesDemo());
+  const reiniciarDemo = async () => {
+    setCargando(true);
+    setErrorApi("");
+    try {
+      const demo = await reiniciarReportesDemo();
+      setReportes(demo);
+    } catch (err) {
+      setErrorApi(err.message || "No se pudieron restablecer los datos demo.");
+    } finally {
+      setCargando(false);
+    }
   };
 
   const ordenados = ordenarPorImpacto(reportes);
@@ -50,6 +102,19 @@ export default function ColaTallerPage() {
         </button>
       </div>
 
+      {errorApi && (
+        <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 flex items-center justify-between gap-4 text-xs text-[#FF3B30]">
+          <span>{errorApi}</span>
+          <button
+            type="button"
+            onClick={cargarReportes}
+            className="font-medium underline shrink-0"
+          >
+            Reintentar
+          </button>
+        </div>
+      )}
+
       <ResumenKPIs
         dineroProtegido={dineroProtegido}
         riesgoActivo={riesgoActivo}
@@ -58,7 +123,11 @@ export default function ColaTallerPage() {
 
       <FiltrosCola filtro={filtro} onCambiarFiltro={setFiltro} />
 
-      {visibles.length === 0 ? (
+      {cargando ? (
+        <p className="text-sm text-neutral-400 py-8 text-center">
+          Cargando cola de taller...
+        </p>
+      ) : visibles.length === 0 ? (
         <p className="text-sm text-neutral-400 py-8 text-center">
           No hay unidades en esta categoría.
         </p>
