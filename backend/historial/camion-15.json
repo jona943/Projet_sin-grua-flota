@@ -1,0 +1,62 @@
+{
+  "unidad_id": "camion-15",
+  "nombre": "Camión 15",
+  "placas": "TX-115-C",
+  "modelo": "Isuzu Forward 800",
+  "anio": 2022,
+  "kilometraje_actual": 243800,
+  "estado": "en_riesgo",
+  "costo_parada_diario_mxn": 13500,
+  "historial": [
+    {
+      "id": "camion-15-mnt-01",
+      "fecha": "2026-02-23",
+      "kilometraje_servicio": 201500,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 4500,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Arturo Delgado",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2026-05-24",
+      "proximo_servicio_km": 216500
+    },
+    {
+      "id": "camion-15-mnt-02",
+      "fecha": "2026-05-27",
+      "kilometraje_servicio": 216600,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reparación de fuga en línea de frenos",
+        "Cambio de cámara de freno trasera"
+      ],
+      "costo_mxn": 8000,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Pérdida de presión al detener la unidad; diafragma de cámara trasera perforado.",
+      "proximo_servicio_fecha": "2026-08-25",
+      "proximo_servicio_km": 231600
+    },
+    {
+      "id": "camion-15-mnt-03",
+      "fecha": "2026-08-05",
+      "kilometraje_servicio": 226300,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 4250,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro. Balatas traseras al 25% de vida útil; programar reemplazo antes de superar los próximos 5,000 km.",
+      "proximo_servicio_fecha": "2026-11-03",
+      "proximo_servicio_km": 241300
+    }
+  ]
+}

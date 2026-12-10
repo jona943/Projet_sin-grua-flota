@@ -1,0 +1,78 @@
+{
+  "unidad_id": "camion-04",
+  "nombre": "Camión 04",
+  "placas": "TX-104-D",
+  "modelo": "Volvo VNL 760",
+  "anio": 2024,
+  "kilometraje_actual": 189800,
+  "estado": "en_riesgo",
+  "costo_parada_diario_mxn": 20500,
+  "historial": [
+    {
+      "id": "camion-04-mnt-01",
+      "fecha": "2026-01-18",
+      "kilometraje_servicio": 135200,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de amortiguadores",
+        "Reemplazo de bolsas de aire de suspensión"
+      ],
+      "costo_mxn": 12500,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Vibración reportada por operador a más de 80 km/h; una bolsa trasera presentaba fisura.",
+      "proximo_servicio_fecha": "2026-04-18",
+      "proximo_servicio_km": 150200
+    },
+    {
+      "id": "camion-04-mnt-02",
+      "fecha": "2026-04-09",
+      "kilometraje_servicio": 151000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 5000,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro.",
+      "proximo_servicio_fecha": "2026-07-08",
+      "proximo_servicio_km": 166000
+    },
+    {
+      "id": "camion-04-mnt-03",
+      "fecha": "2026-06-06",
+      "kilometraje_servicio": 161400,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 7050,
+      "taller": "Taller Central Norte",
+      "tecnico": "Luis Hernández",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-09-04",
+      "proximo_servicio_km": 176400
+    },
+    {
+      "id": "camion-04-mnt-04",
+      "fecha": "2026-08-18",
+      "kilometraje_servicio": 173900,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de llantas",
+        "Reemplazo de válvulas de presión"
+      ],
+      "costo_mxn": 19250,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Se reemplazaron 4 llantas de tracción por corte lateral y desgaste al límite legal. Se observó leve sudoración de aceite en cárter; monitorear en próximo servicio.",
+      "proximo_servicio_fecha": "2026-11-16",
+      "proximo_servicio_km": 188900
+    }
+  ]
+}

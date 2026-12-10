@@ -1,0 +1,79 @@
+{
+  "unidad_id": "camion-22",
+  "nombre": "Camión 22",
+  "placas": "TX-122-D",
+  "modelo": "Mercedes-Benz Actros",
+  "anio": 2022,
+  "kilometraje_actual": 271300,
+  "estado": "critico",
+  "costo_parada_diario_mxn": 19000,
+  "historial": [
+    {
+      "id": "camion-22-mnt-01",
+      "fecha": "2025-09-26",
+      "kilometraje_servicio": 212600,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de amortiguadores",
+        "Reemplazo de bolsas de aire de suspensión"
+      ],
+      "costo_mxn": 12050,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Roberto Castillo",
+      "notas": "Vibración reportada por operador a más de 80 km/h; una bolsa trasera presentaba fisura.",
+      "proximo_servicio_fecha": "2025-12-25",
+      "proximo_servicio_km": 227600
+    },
+    {
+      "id": "camion-22-mnt-02",
+      "fecha": "2025-12-18",
+      "kilometraje_servicio": 221800,
+      "tipo": "preventivo",
+      "servicios": [
+        "Mantenimiento de sistema de enfriamiento",
+        "Cambio de anticongelante",
+        "Revisión de mangueras"
+      ],
+      "costo_mxn": 4050,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Fernando Morales",
+      "notas": "Radiador limpio, termostato operando en rango normal (85-92 °C).",
+      "proximo_servicio_fecha": "2026-03-18",
+      "proximo_servicio_km": 236800
+    },
+    {
+      "id": "camion-22-mnt-03",
+      "fecha": "2026-02-16",
+      "kilometraje_servicio": 233100,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 3800,
+      "taller": "Taller Central Norte",
+      "tecnico": "Arturo Delgado",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro.",
+      "proximo_servicio_fecha": "2026-05-17",
+      "proximo_servicio_km": 248100
+    },
+    {
+      "id": "camion-22-mnt-04",
+      "fecha": "2026-05-02",
+      "kilometraje_servicio": 246500,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reemplazo de alternador",
+        "Cambio de banda serpentina",
+        "Revisión de arnés eléctrico"
+      ],
+      "costo_mxn": 9700,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Alejandro Vargas",
+      "notas": "ALERTA: Sobrecalentamiento reportado dos veces en ruta este mes; posible falla de empaque o radiador obstruido.",
+      "proximo_servicio_fecha": "2026-07-31",
+      "proximo_servicio_km": 261500
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "unidad_id": "camion-08",
+  "nombre": "Camión 08",
+  "placas": "TX-108-B",
+  "modelo": "Hino Serie 500",
+  "anio": 2022,
+  "kilometraje_actual": 261000,
+  "estado": "en_taller",
+  "costo_parada_diario_mxn": 14000,
+  "historial": [
+    {
+      "id": "camion-08-mnt-01",
+      "fecha": "2026-02-26",
+      "kilometraje_servicio": 209400,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 4950,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2026-05-27",
+      "proximo_servicio_km": 224400
+    },
+    {
+      "id": "camion-08-mnt-02",
+      "fecha": "2026-04-25",
+      "kilometraje_servicio": 222900,
+      "tipo": "preventivo",
+      "servicios": [
+        "Mantenimiento de sistema de enfriamiento",
+        "Cambio de anticongelante",
+        "Revisión de mangueras"
+      ],
+      "costo_mxn": 3300,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Radiador limpio, termostato operando en rango normal (85-92 °C).",
+      "proximo_servicio_fecha": "2026-07-24",
+      "proximo_servicio_km": 237900
+    },
+    {
+      "id": "camion-08-mnt-03",
+      "fecha": "2026-07-07",
+      "kilometraje_servicio": 238500,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reparación de fuga de anticongelante",
+        "Cambio de bomba de agua"
+      ],
+      "costo_mxn": 11500,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Luis Hernández",
+      "notas": "Se detectó goteo constante en sello mecánico de bomba de agua. Prueba de presión aprobada.",
+      "proximo_servicio_fecha": "2026-10-05",
+      "proximo_servicio_km": 253500
+    },
+    {
+      "id": "camion-08-mnt-04",
+      "fecha": "2026-10-03",
+      "kilometraje_servicio": 248700,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 6750,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2027-01-01",
+      "proximo_servicio_km": 263700
+    },
+    {
+      "id": "camion-08-mnt-05",
+      "fecha": "2026-12-07",
+      "kilometraje_servicio": 261000,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reparación de fuga de anticongelante",
+        "Cambio de bomba de agua"
+      ],
+      "costo_mxn": 11650,
+      "taller": "Taller Central Norte",
+      "tecnico": "Roberto Castillo",
+      "notas": "Unidad actualmente en bahía por reparación mayor de sistema de enfriamiento y turbo. Entrega estimada en 48 h.",
+      "proximo_servicio_fecha": "2027-03-07",
+      "proximo_servicio_km": 276000
+    }
+  ]
+}

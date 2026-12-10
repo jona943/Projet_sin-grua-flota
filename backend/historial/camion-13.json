@@ -1,0 +1,78 @@
+{
+  "unidad_id": "camion-13",
+  "nombre": "Camión 13",
+  "placas": "TX-113-A",
+  "modelo": "Scania R450",
+  "anio": 2023,
+  "kilometraje_actual": 212800,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 21000,
+  "historial": [
+    {
+      "id": "camion-13-mnt-01",
+      "fecha": "2026-04-26",
+      "kilometraje_servicio": 173900,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de amortiguadores",
+        "Reemplazo de bolsas de aire de suspensión"
+      ],
+      "costo_mxn": 13100,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Luis Hernández",
+      "notas": "Vibración reportada por operador a más de 80 km/h; una bolsa trasera presentaba fisura.",
+      "proximo_servicio_fecha": "2026-07-25",
+      "proximo_servicio_km": 188900
+    },
+    {
+      "id": "camion-13-mnt-02",
+      "fecha": "2026-07-17",
+      "kilometraje_servicio": 186400,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 3150,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2026-10-15",
+      "proximo_servicio_km": 201400
+    },
+    {
+      "id": "camion-13-mnt-03",
+      "fecha": "2026-09-14",
+      "kilometraje_servicio": 201000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 5550,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Roberto Castillo",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2026-12-13",
+      "proximo_servicio_km": 216000
+    },
+    {
+      "id": "camion-13-mnt-04",
+      "fecha": "2026-11-27",
+      "kilometraje_servicio": 210200,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de llantas",
+        "Reemplazo de válvulas de presión"
+      ],
+      "costo_mxn": 18200,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Fernando Morales",
+      "notas": "Se reemplazaron 4 llantas de tracción por corte lateral y desgaste al límite legal.",
+      "proximo_servicio_fecha": "2027-02-25",
+      "proximo_servicio_km": 225200
+    }
+  ]
+}
