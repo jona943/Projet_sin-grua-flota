@@ -1,0 +1,62 @@
+{
+  "unidad_id": "camion-06",
+  "nombre": "Camión 06",
+  "placas": "TX-106-F",
+  "modelo": "Mercedes-Benz Actros",
+  "anio": 2023,
+  "kilometraje_actual": 192400,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 19000,
+  "historial": [
+    {
+      "id": "camion-06-mnt-01",
+      "fecha": "2026-06-18",
+      "kilometraje_servicio": 162800,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 5700,
+      "taller": "Taller Central Norte",
+      "tecnico": "Roberto Castillo",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2026-09-16",
+      "proximo_servicio_km": 177800
+    },
+    {
+      "id": "camion-06-mnt-02",
+      "fecha": "2026-09-18",
+      "kilometraje_servicio": 173700,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reparación de fuga en línea de frenos",
+        "Cambio de cámara de freno trasera"
+      ],
+      "costo_mxn": 7400,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Fernando Morales",
+      "notas": "Pérdida de presión al detener la unidad; diafragma de cámara trasera perforado.",
+      "proximo_servicio_fecha": "2026-12-17",
+      "proximo_servicio_km": 188700
+    },
+    {
+      "id": "camion-06-mnt-03",
+      "fecha": "2026-11-26",
+      "kilometraje_servicio": 186700,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 4350,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Arturo Delgado",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2027-02-24",
+      "proximo_servicio_km": 201700
+    }
+  ]
+}

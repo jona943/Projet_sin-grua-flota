@@ -1,0 +1,78 @@
+{
+  "unidad_id": "camion-16",
+  "nombre": "Camión 16",
+  "placas": "TX-116-D",
+  "modelo": "Hino Serie 500",
+  "anio": 2025,
+  "kilometraje_actual": 129500,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 14000,
+  "historial": [
+    {
+      "id": "camion-16-mnt-01",
+      "fecha": "2026-02-19",
+      "kilometraje_servicio": 91800,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de sensor NOx",
+        "Regeneración forzada de filtro DPF"
+      ],
+      "costo_mxn": 14000,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Testigo check engine activo con pérdida parcial de potencia; sistema de emisiones normalizado.",
+      "proximo_servicio_fecha": "2026-05-20",
+      "proximo_servicio_km": 106800
+    },
+    {
+      "id": "camion-16-mnt-02",
+      "fecha": "2026-05-25",
+      "kilometraje_servicio": 100700,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 5400,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2026-08-23",
+      "proximo_servicio_km": 115700
+    },
+    {
+      "id": "camion-16-mnt-03",
+      "fecha": "2026-08-05",
+      "kilometraje_servicio": 111700,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 4350,
+      "taller": "Taller Central Norte",
+      "tecnico": "Luis Hernández",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2026-11-03",
+      "proximo_servicio_km": 126700
+    },
+    {
+      "id": "camion-16-mnt-04",
+      "fecha": "2026-10-31",
+      "kilometraje_servicio": 124800,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de amortiguadores",
+        "Reemplazo de bolsas de aire de suspensión"
+      ],
+      "costo_mxn": 13250,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Vibración reportada por operador a más de 80 km/h; una bolsa trasera presentaba fisura.",
+      "proximo_servicio_fecha": "2027-01-29",
+      "proximo_servicio_km": 139800
+    }
+  ]
+}

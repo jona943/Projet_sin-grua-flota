@@ -1,0 +1,60 @@
+{
+  "unidad_id": "camion-01",
+  "nombre": "Camión 01",
+  "placas": "TX-101-A",
+  "modelo": "Kenworth T680",
+  "anio": 2022,
+  "kilometraje_actual": 163400,
+  "estado": "en_riesgo",
+  "costo_parada_diario_mxn": 19500,
+  "historial": [
+    {
+      "id": "camion-01-mnt-01",
+      "fecha": "2026-01-20",
+      "kilometraje_servicio": 124500,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite"
+      ],
+      "costo_mxn": 4200,
+      "taller": "Taller Central Norte",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Aceite sintético 15W-40. Niveles de fluidos y presión de motor normales.",
+      "proximo_servicio_fecha": "2026-04-20",
+      "proximo_servicio_km": 139500
+    },
+    {
+      "id": "camion-01-mnt-02",
+      "fecha": "2026-03-15",
+      "kilometraje_servicio": 133800,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de balatas",
+        "Reemplazo de fusible"
+      ],
+      "costo_mxn": 6850,
+      "taller": "Taller Central Norte",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Desgaste prematuro en balatas delanteras y fusible de luces auxiliares fundido. Se ajustó sistema de frenos.",
+      "proximo_servicio_fecha": "2026-06-15",
+      "proximo_servicio_km": 148800
+    },
+    {
+      "id": "camion-01-mnt-03",
+      "fecha": "2026-06-20",
+      "kilometraje_servicio": 146200,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de llantas",
+        "Alineación y balanceo"
+      ],
+      "costo_mxn": 19200,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Luis Hernández",
+      "notas": "Cambio de 4 llantas de tracción por desgaste irregular. Se recomienda revisar suspensión en el próximo servicio.",
+      "proximo_servicio_fecha": "2026-09-20",
+      "proximo_servicio_km": 161200
+    }
+  ]
+}

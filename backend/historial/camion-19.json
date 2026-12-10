@@ -1,0 +1,78 @@
+{
+  "unidad_id": "camion-19",
+  "nombre": "Camión 19",
+  "placas": "TX-119-A",
+  "modelo": "International LT",
+  "anio": 2020,
+  "kilometraje_actual": 319700,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 17500,
+  "historial": [
+    {
+      "id": "camion-19-mnt-01",
+      "fecha": "2026-04-18",
+      "kilometraje_servicio": 275700,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de llantas",
+        "Reemplazo de válvulas de presión"
+      ],
+      "costo_mxn": 18650,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Arturo Delgado",
+      "notas": "Se reemplazaron 4 llantas de tracción por corte lateral y desgaste al límite legal.",
+      "proximo_servicio_fecha": "2026-07-17",
+      "proximo_servicio_km": 290700
+    },
+    {
+      "id": "camion-19-mnt-02",
+      "fecha": "2026-06-27",
+      "kilometraje_servicio": 288500,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 4200,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2026-09-25",
+      "proximo_servicio_km": 303500
+    },
+    {
+      "id": "camion-19-mnt-03",
+      "fecha": "2026-09-20",
+      "kilometraje_servicio": 303400,
+      "tipo": "preventivo",
+      "servicios": [
+        "Mantenimiento de sistema de enfriamiento",
+        "Cambio de anticongelante",
+        "Revisión de mangueras"
+      ],
+      "costo_mxn": 4200,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Radiador limpio, termostato operando en rango normal (85-92 °C).",
+      "proximo_servicio_fecha": "2026-12-19",
+      "proximo_servicio_km": 318400
+    },
+    {
+      "id": "camion-19-mnt-04",
+      "fecha": "2026-11-21",
+      "kilometraje_servicio": 312900,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de sensor NOx",
+        "Regeneración forzada de filtro DPF"
+      ],
+      "costo_mxn": 14150,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Testigo check engine activo con pérdida parcial de potencia; sistema de emisiones normalizado.",
+      "proximo_servicio_fecha": "2027-02-19",
+      "proximo_servicio_km": 327900
+    }
+  ]
+}

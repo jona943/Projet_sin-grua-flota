@@ -1,0 +1,63 @@
+{
+  "unidad_id": "camion-09",
+  "nombre": "Camión 09",
+  "placas": "TX-109-C",
+  "modelo": "Kenworth T680",
+  "anio": 2025,
+  "kilometraje_actual": 112700,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 19500,
+  "historial": [
+    {
+      "id": "camion-09-mnt-01",
+      "fecha": "2026-06-03",
+      "kilometraje_servicio": 80700,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 3450,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Luis Hernández",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2026-09-01",
+      "proximo_servicio_km": 95700
+    },
+    {
+      "id": "camion-09-mnt-02",
+      "fecha": "2026-08-09",
+      "kilometraje_servicio": 95500,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reemplazo de alternador",
+        "Cambio de banda serpentina",
+        "Revisión de arnés eléctrico"
+      ],
+      "costo_mxn": 10150,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Caída de voltaje intermitente en tablero; alternador presentaba diodos dañados.",
+      "proximo_servicio_fecha": "2026-11-07",
+      "proximo_servicio_km": 110500
+    },
+    {
+      "id": "camion-09-mnt-03",
+      "fecha": "2026-10-30",
+      "kilometraje_servicio": 104900,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 4800,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Roberto Castillo",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2027-01-28",
+      "proximo_servicio_km": 119900
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "unidad_id": "camion-28",
+  "nombre": "Camión 28",
+  "placas": "TX-128-D",
+  "modelo": "Volvo VNL 760",
+  "anio": 2019,
+  "kilometraje_actual": 371400,
+  "estado": "critico",
+  "costo_parada_diario_mxn": 20500,
+  "historial": [
+    {
+      "id": "camion-28-mnt-01",
+      "fecha": "2025-10-06",
+      "kilometraje_servicio": 314400,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de llantas",
+        "Reemplazo de válvulas de presión"
+      ],
+      "costo_mxn": 19250,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Se reemplazaron 4 llantas de tracción por corte lateral y desgaste al límite legal.",
+      "proximo_servicio_fecha": "2026-01-04",
+      "proximo_servicio_km": 329400
+    },
+    {
+      "id": "camion-28-mnt-02",
+      "fecha": "2025-12-16",
+      "kilometraje_servicio": 323900,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 7200,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-03-16",
+      "proximo_servicio_km": 338900
+    },
+    {
+      "id": "camion-28-mnt-03",
+      "fecha": "2026-03-12",
+      "kilometraje_servicio": 335500,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 4200,
+      "taller": "Taller Central Norte",
+      "tecnico": "Luis Hernández",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2026-06-10",
+      "proximo_servicio_km": 350500
+    },
+    {
+      "id": "camion-28-mnt-04",
+      "fecha": "2026-05-14",
+      "kilometraje_servicio": 349200,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de baterías",
+        "Limpieza de terminales",
+        "Reemplazo de relevador de arranque"
+      ],
+      "costo_mxn": 8750,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "ALERTA: Patinaje intermitente en transmisión y testigo de motor activo; riesgo elevado de quedar varado con carga.",
+      "proximo_servicio_fecha": "2026-08-12",
+      "proximo_servicio_km": 364200
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "unidad_id": "camion-20",
+  "nombre": "Camión 20",
+  "placas": "TX-120-B",
+  "modelo": "Volvo VNL 760",
+  "anio": 2023,
+  "kilometraje_actual": 228000,
+  "estado": "en_riesgo",
+  "costo_parada_diario_mxn": 20500,
+  "historial": [
+    {
+      "id": "camion-20-mnt-01",
+      "fecha": "2025-09-25",
+      "kilometraje_servicio": 166000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 4800,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2025-12-24",
+      "proximo_servicio_km": 181000
+    },
+    {
+      "id": "camion-20-mnt-02",
+      "fecha": "2025-12-06",
+      "kilometraje_servicio": 180100,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 4350,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2026-03-06",
+      "proximo_servicio_km": 195100
+    },
+    {
+      "id": "camion-20-mnt-03",
+      "fecha": "2026-03-03",
+      "kilometraje_servicio": 188800,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de clutch (embrague)",
+        "Rectificado de volante motor"
+      ],
+      "costo_mxn": 22400,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Luis Hernández",
+      "notas": "Patina en cambios altos con carga completa. Se instaló kit reforzado.",
+      "proximo_servicio_fecha": "2026-06-01",
+      "proximo_servicio_km": 203800
+    },
+    {
+      "id": "camion-20-mnt-04",
+      "fecha": "2026-05-06",
+      "kilometraje_servicio": 199600,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 4050,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2026-08-04",
+      "proximo_servicio_km": 214600
+    },
+    {
+      "id": "camion-20-mnt-05",
+      "fecha": "2026-07-24",
+      "kilometraje_servicio": 212500,
+      "tipo": "preventivo",
+      "servicios": [
+        "Mantenimiento de sistema de enfriamiento",
+        "Cambio de anticongelante",
+        "Revisión de mangueras"
+      ],
+      "costo_mxn": 4050,
+      "taller": "Taller Central Norte",
+      "tecnico": "Roberto Castillo",
+      "notas": "Radiador limpio, termostato operando en rango normal (85-92 °C). Temperatura de motor ligeramente elevada en subidas prolongadas; revisar ventilador y termostato.",
+      "proximo_servicio_fecha": "2026-10-22",
+      "proximo_servicio_km": 227500
+    }
+  ]
+}

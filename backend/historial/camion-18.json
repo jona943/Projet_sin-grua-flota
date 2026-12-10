@@ -1,0 +1,63 @@
+{
+  "unidad_id": "camion-18",
+  "nombre": "Camión 18",
+  "placas": "TX-118-F",
+  "modelo": "Freightliner Cascadia",
+  "anio": 2024,
+  "kilometraje_actual": 144500,
+  "estado": "en_taller",
+  "costo_parada_diario_mxn": 18500,
+  "historial": [
+    {
+      "id": "camion-18-mnt-01",
+      "fecha": "2026-07-09",
+      "kilometraje_servicio": 119400,
+      "tipo": "preventivo",
+      "servicios": [
+        "Mantenimiento de sistema de enfriamiento",
+        "Cambio de anticongelante",
+        "Revisión de mangueras"
+      ],
+      "costo_mxn": 4350,
+      "taller": "Taller Central Norte",
+      "tecnico": "Roberto Castillo",
+      "notas": "Radiador limpio, termostato operando en rango normal (85-92 °C).",
+      "proximo_servicio_fecha": "2026-10-07",
+      "proximo_servicio_km": 134400
+    },
+    {
+      "id": "camion-18-mnt-02",
+      "fecha": "2026-09-15",
+      "kilometraje_servicio": 130900,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reemplazo de alternador",
+        "Cambio de banda serpentina",
+        "Revisión de arnés eléctrico"
+      ],
+      "costo_mxn": 9100,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Fernando Morales",
+      "notas": "Caída de voltaje intermitente en tablero; alternador presentaba diodos dañados.",
+      "proximo_servicio_fecha": "2026-12-14",
+      "proximo_servicio_km": 145900
+    },
+    {
+      "id": "camion-18-mnt-03",
+      "fecha": "2026-12-07",
+      "kilometraje_servicio": 144500,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reemplazo de alternador",
+        "Cambio de banda serpentina",
+        "Revisión de arnés eléctrico"
+      ],
+      "costo_mxn": 10000,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Arturo Delgado",
+      "notas": "Unidad en taller por cambio de conjunto de embrague y diagnóstico de arnés eléctrico principal.",
+      "proximo_servicio_fecha": "2027-03-07",
+      "proximo_servicio_km": 159500
+    }
+  ]
+}

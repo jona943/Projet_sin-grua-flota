@@ -1,0 +1,63 @@
+{
+  "unidad_id": "camion-27",
+  "nombre": "Camión 27",
+  "placas": "TX-127-C",
+  "modelo": "International LT",
+  "anio": 2023,
+  "kilometraje_actual": 188500,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 17500,
+  "historial": [
+    {
+      "id": "camion-27-mnt-01",
+      "fecha": "2026-06-29",
+      "kilometraje_servicio": 158100,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 4350,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Arturo Delgado",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2026-09-27",
+      "proximo_servicio_km": 173100
+    },
+    {
+      "id": "camion-27-mnt-02",
+      "fecha": "2026-09-06",
+      "kilometraje_servicio": 173800,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reemplazo de alternador",
+        "Cambio de banda serpentina",
+        "Revisión de arnés eléctrico"
+      ],
+      "costo_mxn": 9700,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Caída de voltaje intermitente en tablero; alternador presentaba diodos dañados.",
+      "proximo_servicio_fecha": "2026-12-05",
+      "proximo_servicio_km": 188800
+    },
+    {
+      "id": "camion-27-mnt-03",
+      "fecha": "2026-11-29",
+      "kilometraje_servicio": 184100,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 4650,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2027-02-27",
+      "proximo_servicio_km": 199100
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "unidad_id": "camion-25",
+  "nombre": "Camión 25",
+  "placas": "TX-125-A",
+  "modelo": "Kenworth T680",
+  "anio": 2024,
+  "kilometraje_actual": 182100,
+  "estado": "en_riesgo",
+  "costo_parada_diario_mxn": 19500,
+  "historial": [
+    {
+      "id": "camion-25-mnt-01",
+      "fecha": "2025-12-05",
+      "kilometraje_servicio": 130500,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de sensor NOx",
+        "Regeneración forzada de filtro DPF"
+      ],
+      "costo_mxn": 14600,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Luis Hernández",
+      "notas": "Testigo check engine activo con pérdida parcial de potencia; sistema de emisiones normalizado.",
+      "proximo_servicio_fecha": "2026-03-05",
+      "proximo_servicio_km": 145500
+    },
+    {
+      "id": "camion-25-mnt-02",
+      "fecha": "2026-02-01",
+      "kilometraje_servicio": 143600,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 3650,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro.",
+      "proximo_servicio_fecha": "2026-05-02",
+      "proximo_servicio_km": 158600
+    },
+    {
+      "id": "camion-25-mnt-03",
+      "fecha": "2026-04-15",
+      "kilometraje_servicio": 158800,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 7350,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Roberto Castillo",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-07-14",
+      "proximo_servicio_km": 173800
+    },
+    {
+      "id": "camion-25-mnt-04",
+      "fecha": "2026-07-12",
+      "kilometraje_servicio": 168600,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de amortiguadores",
+        "Reemplazo de bolsas de aire de suspensión"
+      ],
+      "costo_mxn": 12200,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Fernando Morales",
+      "notas": "Vibración reportada por operador a más de 80 km/h; una bolsa trasera presentaba fisura. Desgaste irregular en llanta delantera derecha; requiere revisión de terminales de dirección.",
+      "proximo_servicio_fecha": "2026-10-10",
+      "proximo_servicio_km": 183600
+    }
+  ]
+}
