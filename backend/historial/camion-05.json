@@ -1,0 +1,97 @@
+{
+  "unidad_id": "camion-05",
+  "nombre": "Camión 05",
+  "placas": "TX-105-E",
+  "modelo": "Scania R450",
+  "anio": 2020,
+  "kilometraje_actual": 349000,
+  "estado": "critico",
+  "costo_parada_diario_mxn": 21000,
+  "historial": [
+    {
+      "id": "camion-05-mnt-01",
+      "fecha": "2025-08-10",
+      "kilometraje_servicio": 272500,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 4500,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Luis Hernández",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2025-11-08",
+      "proximo_servicio_km": 287500
+    },
+    {
+      "id": "camion-05-mnt-02",
+      "fecha": "2025-11-01",
+      "kilometraje_servicio": 282100,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 5100,
+      "taller": "Taller Central Norte",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2026-01-30",
+      "proximo_servicio_km": 297100
+    },
+    {
+      "id": "camion-05-mnt-03",
+      "fecha": "2025-12-31",
+      "kilometraje_servicio": 293800,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de balatas",
+        "Reemplazo de fusible",
+        "Ajuste de matracas"
+      ],
+      "costo_mxn": 6450,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Roberto Castillo",
+      "notas": "Desgaste acelerado en eje delantero por ruta con pendientes; fusible de luces auxiliares fundido.",
+      "proximo_servicio_fecha": "2026-03-31",
+      "proximo_servicio_km": 308800
+    },
+    {
+      "id": "camion-05-mnt-04",
+      "fecha": "2026-03-16",
+      "kilometraje_servicio": 307600,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 4850,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Fernando Morales",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro.",
+      "proximo_servicio_fecha": "2026-06-14",
+      "proximo_servicio_km": 322600
+    },
+    {
+      "id": "camion-05-mnt-05",
+      "fecha": "2026-06-14",
+      "kilometraje_servicio": 323500,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de baterías",
+        "Limpieza de terminales",
+        "Reemplazo de relevador de arranque"
+      ],
+      "costo_mxn": 8300,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Arturo Delgado",
+      "notas": "ALERTA: Fuga activa en sello de diferencial y servicio preventivo vencido. Alto riesgo de falla en carretera.",
+      "proximo_servicio_fecha": "2026-09-12",
+      "proximo_servicio_km": 338500
+    }
+  ]
+}

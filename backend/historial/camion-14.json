@@ -1,0 +1,97 @@
+{
+  "unidad_id": "camion-14",
+  "nombre": "Camión 14",
+  "placas": "TX-114-B",
+  "modelo": "Mercedes-Benz Actros",
+  "anio": 2019,
+  "kilometraje_actual": 367300,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 19000,
+  "historial": [
+    {
+      "id": "camion-14-mnt-01",
+      "fecha": "2025-12-09",
+      "kilometraje_servicio": 311200,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 4400,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Roberto Castillo",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro.",
+      "proximo_servicio_fecha": "2026-03-09",
+      "proximo_servicio_km": 326200
+    },
+    {
+      "id": "camion-14-mnt-02",
+      "fecha": "2026-03-03",
+      "kilometraje_servicio": 325000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 6450,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Fernando Morales",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-06-01",
+      "proximo_servicio_km": 340000
+    },
+    {
+      "id": "camion-14-mnt-03",
+      "fecha": "2026-05-03",
+      "kilometraje_servicio": 340900,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de balatas",
+        "Reemplazo de fusible",
+        "Ajuste de matracas"
+      ],
+      "costo_mxn": 7050,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Arturo Delgado",
+      "notas": "Desgaste acelerado en eje delantero por ruta con pendientes; fusible de luces auxiliares fundido.",
+      "proximo_servicio_fecha": "2026-08-01",
+      "proximo_servicio_km": 355900
+    },
+    {
+      "id": "camion-14-mnt-04",
+      "fecha": "2026-07-18",
+      "kilometraje_servicio": 351400,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 3000,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2026-10-16",
+      "proximo_servicio_km": 366400
+    },
+    {
+      "id": "camion-14-mnt-05",
+      "fecha": "2026-10-17",
+      "kilometraje_servicio": 364000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 5400,
+      "taller": "Taller Central Norte",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2027-01-15",
+      "proximo_servicio_km": 379000
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "unidad_id": "camion-24",
+  "nombre": "Camión 24",
+  "placas": "TX-124-F",
+  "modelo": "Hino Serie 500",
+  "anio": 2021,
+  "kilometraje_actual": 268200,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 14000,
+  "historial": [
+    {
+      "id": "camion-24-mnt-01",
+      "fecha": "2026-05-27",
+      "kilometraje_servicio": 240200,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 7500,
+      "taller": "Taller Central Norte",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-08-25",
+      "proximo_servicio_km": 255200
+    },
+    {
+      "id": "camion-24-mnt-02",
+      "fecha": "2026-08-29",
+      "kilometraje_servicio": 252000,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reparación de fuga en línea de frenos",
+        "Cambio de cámara de freno trasera"
+      ],
+      "costo_mxn": 6950,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Pérdida de presión al detener la unidad; diafragma de cámara trasera perforado.",
+      "proximo_servicio_fecha": "2026-11-27",
+      "proximo_servicio_km": 267000
+    },
+    {
+      "id": "camion-24-mnt-03",
+      "fecha": "2026-11-08",
+      "kilometraje_servicio": 265900,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 4050,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Luis Hernández",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2027-02-06",
+      "proximo_servicio_km": 280900
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "unidad_id": "camion-07",
+  "nombre": "Camión 07",
+  "placas": "TX-107-A",
+  "modelo": "Isuzu Forward 800",
+  "anio": 2019,
+  "kilometraje_actual": 360900,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 13500,
+  "historial": [
+    {
+      "id": "camion-07-mnt-01",
+      "fecha": "2026-02-07",
+      "kilometraje_servicio": 319100,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de sensor NOx",
+        "Regeneración forzada de filtro DPF"
+      ],
+      "costo_mxn": 15050,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Arturo Delgado",
+      "notas": "Testigo check engine activo con pérdida parcial de potencia; sistema de emisiones normalizado.",
+      "proximo_servicio_fecha": "2026-05-08",
+      "proximo_servicio_km": 334100
+    },
+    {
+      "id": "camion-07-mnt-02",
+      "fecha": "2026-05-12",
+      "kilometraje_servicio": 331300,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 6900,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-08-10",
+      "proximo_servicio_km": 346300
+    },
+    {
+      "id": "camion-07-mnt-03",
+      "fecha": "2026-07-22",
+      "kilometraje_servicio": 345600,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 5550,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2026-10-20",
+      "proximo_servicio_km": 360600
+    },
+    {
+      "id": "camion-07-mnt-04",
+      "fecha": "2026-10-16",
+      "kilometraje_servicio": 354500,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de amortiguadores",
+        "Reemplazo de bolsas de aire de suspensión"
+      ],
+      "costo_mxn": 12650,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Vibración reportada por operador a más de 80 km/h; una bolsa trasera presentaba fisura.",
+      "proximo_servicio_fecha": "2027-01-14",
+      "proximo_servicio_km": 369500
+    }
+  ]
+}

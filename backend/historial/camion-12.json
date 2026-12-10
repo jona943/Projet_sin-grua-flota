@@ -1,0 +1,62 @@
+{
+  "unidad_id": "camion-12",
+  "nombre": "Camión 12",
+  "placas": "TX-112-F",
+  "modelo": "Volvo VNL 760",
+  "anio": 2020,
+  "kilometraje_actual": 331900,
+  "estado": "critico",
+  "costo_parada_diario_mxn": 20500,
+  "historial": [
+    {
+      "id": "camion-12-mnt-01",
+      "fecha": "2025-11-10",
+      "kilometraje_servicio": 283600,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 5700,
+      "taller": "Taller Central Norte",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2026-02-08",
+      "proximo_servicio_km": 298600
+    },
+    {
+      "id": "camion-12-mnt-02",
+      "fecha": "2026-01-29",
+      "kilometraje_servicio": 294800,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de baterías",
+        "Limpieza de terminales",
+        "Reemplazo de relevador de arranque"
+      ],
+      "costo_mxn": 8450,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Jorge Ramírez",
+      "notas": "Arranque lento en madrugada; dos baterías con celdas por debajo de 11.8 V.",
+      "proximo_servicio_fecha": "2026-04-29",
+      "proximo_servicio_km": 309800
+    },
+    {
+      "id": "camion-12-mnt-03",
+      "fecha": "2026-05-04",
+      "kilometraje_servicio": 308100,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reparación de fuga en línea de frenos",
+        "Cambio de cámara de freno trasera"
+      ],
+      "costo_mxn": 8150,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Luis Hernández",
+      "notas": "ALERTA: Ruidos metálicos en frenos traseros y alerta recurrente de presión de aire. Requiere detención inmediata.",
+      "proximo_servicio_fecha": "2026-08-02",
+      "proximo_servicio_km": 323100
+    }
+  ]
+}

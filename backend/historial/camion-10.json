@@ -1,0 +1,78 @@
+{
+  "unidad_id": "camion-10",
+  "nombre": "Camión 10",
+  "placas": "TX-110-D",
+  "modelo": "Freightliner Cascadia",
+  "anio": 2021,
+  "kilometraje_actual": 283600,
+  "estado": "en_riesgo",
+  "costo_parada_diario_mxn": 18500,
+  "historial": [
+    {
+      "id": "camion-10-mnt-01",
+      "fecha": "2026-01-15",
+      "kilometraje_servicio": 237000,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de llantas",
+        "Reemplazo de válvulas de presión"
+      ],
+      "costo_mxn": 18050,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Roberto Castillo",
+      "notas": "Se reemplazaron 4 llantas de tracción por corte lateral y desgaste al límite legal.",
+      "proximo_servicio_fecha": "2026-04-15",
+      "proximo_servicio_km": 252000
+    },
+    {
+      "id": "camion-10-mnt-02",
+      "fecha": "2026-03-25",
+      "kilometraje_servicio": 245600,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 5400,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Fernando Morales",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2026-06-23",
+      "proximo_servicio_km": 260600
+    },
+    {
+      "id": "camion-10-mnt-03",
+      "fecha": "2026-06-17",
+      "kilometraje_servicio": 256300,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 3300,
+      "taller": "Taller Central Norte",
+      "tecnico": "Arturo Delgado",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2026-09-15",
+      "proximo_servicio_km": 271300
+    },
+    {
+      "id": "camion-10-mnt-04",
+      "fecha": "2026-08-17",
+      "kilometraje_servicio": 269100,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de sensor NOx",
+        "Regeneración forzada de filtro DPF"
+      ],
+      "costo_mxn": 15200,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Testigo check engine activo con pérdida parcial de potencia; sistema de emisiones normalizado. Segundo reemplazo de fusible en los últimos 4 meses; requiere diagnóstico eléctrico completo.",
+      "proximo_servicio_fecha": "2026-11-15",
+      "proximo_servicio_km": 284100
+    }
+  ]
+}

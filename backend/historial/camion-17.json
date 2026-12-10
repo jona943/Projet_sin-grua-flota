@@ -1,0 +1,96 @@
+{
+  "unidad_id": "camion-17",
+  "nombre": "Camión 17",
+  "placas": "TX-117-E",
+  "modelo": "Kenworth T680",
+  "anio": 2021,
+  "kilometraje_actual": 299400,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 19500,
+  "historial": [
+    {
+      "id": "camion-17-mnt-01",
+      "fecha": "2026-01-23",
+      "kilometraje_servicio": 248100,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 7950,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Luis Hernández",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-04-23",
+      "proximo_servicio_km": 263100
+    },
+    {
+      "id": "camion-17-mnt-02",
+      "fecha": "2026-03-23",
+      "kilometraje_servicio": 258300,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 4950,
+      "taller": "Taller Central Norte",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2026-06-21",
+      "proximo_servicio_km": 273300
+    },
+    {
+      "id": "camion-17-mnt-03",
+      "fecha": "2026-06-05",
+      "kilometraje_servicio": 270600,
+      "tipo": "correctivo",
+      "servicios": [
+        "Reparación de fuga de anticongelante",
+        "Cambio de bomba de agua"
+      ],
+      "costo_mxn": 10450,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Roberto Castillo",
+      "notas": "Se detectó goteo constante en sello mecánico de bomba de agua. Prueba de presión aprobada.",
+      "proximo_servicio_fecha": "2026-09-03",
+      "proximo_servicio_km": 285600
+    },
+    {
+      "id": "camion-17-mnt-04",
+      "fecha": "2026-09-02",
+      "kilometraje_servicio": 285000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 5250,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Fernando Morales",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2026-12-01",
+      "proximo_servicio_km": 300000
+    },
+    {
+      "id": "camion-17-mnt-05",
+      "fecha": "2026-11-07",
+      "kilometraje_servicio": 294000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 4200,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Arturo Delgado",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2027-02-05",
+      "proximo_servicio_km": 309000
+    }
+  ]
+}

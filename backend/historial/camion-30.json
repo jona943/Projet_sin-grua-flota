@@ -1,0 +1,63 @@
+{
+  "unidad_id": "camion-30",
+  "nombre": "Camión 30",
+  "placas": "TX-130-F",
+  "modelo": "Mercedes-Benz Actros",
+  "anio": 2025,
+  "kilometraje_actual": 137800,
+  "estado": "en_riesgo",
+  "costo_parada_diario_mxn": 19000,
+  "historial": [
+    {
+      "id": "camion-30-mnt-01",
+      "fecha": "2026-04-17",
+      "kilometraje_servicio": 95000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 3750,
+      "taller": "Taller Central Norte",
+      "tecnico": "Roberto Castillo",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2026-07-16",
+      "proximo_servicio_km": 110000
+    },
+    {
+      "id": "camion-30-mnt-02",
+      "fecha": "2026-07-08",
+      "kilometraje_servicio": 107100,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de baterías",
+        "Limpieza de terminales",
+        "Reemplazo de relevador de arranque"
+      ],
+      "costo_mxn": 8000,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Fernando Morales",
+      "notas": "Arranque lento en madrugada; dos baterías con celdas por debajo de 11.8 V.",
+      "proximo_servicio_fecha": "2026-10-06",
+      "proximo_servicio_km": 122100
+    },
+    {
+      "id": "camion-30-mnt-03",
+      "fecha": "2026-09-05",
+      "kilometraje_servicio": 121300,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 5100,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Arturo Delgado",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable. Vibración leve en diferencial trasero al acelerar con carga; revisar nivel y holgura.",
+      "proximo_servicio_fecha": "2026-12-04",
+      "proximo_servicio_km": 136300
+    }
+  ]
+}

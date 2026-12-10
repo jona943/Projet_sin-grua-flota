@@ -1,0 +1,63 @@
+{
+  "unidad_id": "camion-21",
+  "nombre": "Camión 21",
+  "placas": "TX-121-C",
+  "modelo": "Scania R450",
+  "anio": 2019,
+  "kilometraje_actual": 355900,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 21000,
+  "historial": [
+    {
+      "id": "camion-21-mnt-01",
+      "fecha": "2026-06-01",
+      "kilometraje_servicio": 322300,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 3950,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Luis Hernández",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro.",
+      "proximo_servicio_fecha": "2026-08-30",
+      "proximo_servicio_km": 337300
+    },
+    {
+      "id": "camion-21-mnt-02",
+      "fecha": "2026-08-21",
+      "kilometraje_servicio": 337700,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de baterías",
+        "Limpieza de terminales",
+        "Reemplazo de relevador de arranque"
+      ],
+      "costo_mxn": 9050,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Arranque lento en madrugada; dos baterías con celdas por debajo de 11.8 V.",
+      "proximo_servicio_fecha": "2026-11-19",
+      "proximo_servicio_km": 352700
+    },
+    {
+      "id": "camion-21-mnt-03",
+      "fecha": "2026-10-18",
+      "kilometraje_servicio": 347700,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 4650,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Roberto Castillo",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2027-01-16",
+      "proximo_servicio_km": 362700
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "unidad_id": "camion-29",
+  "nombre": "Camión 29",
+  "placas": "TX-129-E",
+  "modelo": "Scania R450",
+  "anio": 2022,
+  "kilometraje_actual": 258800,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 21000,
+  "historial": [
+    {
+      "id": "camion-29-mnt-01",
+      "fecha": "2025-12-24",
+      "kilometraje_servicio": 204700,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Revisión de frenos de aire",
+        "Engrase de chasis"
+      ],
+      "costo_mxn": 5250,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Luis Hernández",
+      "notas": "Lubricación completa de quinta rueda y crucetas. Presión de aire estable.",
+      "proximo_servicio_fecha": "2026-03-24",
+      "proximo_servicio_km": 219700
+    },
+    {
+      "id": "camion-29-mnt-02",
+      "fecha": "2026-03-07",
+      "kilometraje_servicio": 215500,
+      "tipo": "preventivo",
+      "servicios": [
+        "Mantenimiento de sistema de enfriamiento",
+        "Cambio de anticongelante",
+        "Revisión de mangueras"
+      ],
+      "costo_mxn": 3600,
+      "taller": "Taller Central Norte",
+      "tecnico": "Miguel Ángel Torres",
+      "notas": "Radiador limpio, termostato operando en rango normal (85-92 °C).",
+      "proximo_servicio_fecha": "2026-06-05",
+      "proximo_servicio_km": 230500
+    },
+    {
+      "id": "camion-29-mnt-03",
+      "fecha": "2026-06-03",
+      "kilometraje_servicio": 228400,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de clutch (embrague)",
+        "Rectificado de volante motor"
+      ],
+      "costo_mxn": 23000,
+      "taller": "Centro de Servicio Bajío",
+      "tecnico": "Roberto Castillo",
+      "notas": "Patina en cambios altos con carga completa. Se instaló kit reforzado.",
+      "proximo_servicio_fecha": "2026-09-01",
+      "proximo_servicio_km": 243400
+    },
+    {
+      "id": "camion-29-mnt-04",
+      "fecha": "2026-08-07",
+      "kilometraje_servicio": 243400,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite de transmisión",
+        "Cambio de aceite de diferencial",
+        "Inspección de sellos"
+      ],
+      "costo_mxn": 7050,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Fernando Morales",
+      "notas": "Sin presencia de rebaba metálica en tapón magnético. Sellos secos.",
+      "proximo_servicio_fecha": "2026-11-05",
+      "proximo_servicio_km": 258400
+    },
+    {
+      "id": "camion-29-mnt-05",
+      "fecha": "2026-10-26",
+      "kilometraje_servicio": 253000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtros",
+        "Escaneo electrónico de motor"
+      ],
+      "costo_mxn": 5700,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Arturo Delgado",
+      "notas": "Sin códigos de falla activos en ECM. Baterías con carga óptima.",
+      "proximo_servicio_fecha": "2027-01-24",
+      "proximo_servicio_km": 268000
+    }
+  ]
+}

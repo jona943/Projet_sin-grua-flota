@@ -1,0 +1,96 @@
+{
+  "unidad_id": "camion-02",
+  "nombre": "Camión 02",
+  "placas": "TX-102-B",
+  "modelo": "Freightliner Cascadia",
+  "anio": 2025,
+  "kilometraje_actual": 141900,
+  "estado": "operativo",
+  "costo_parada_diario_mxn": 18500,
+  "historial": [
+    {
+      "id": "camion-02-mnt-01",
+      "fecha": "2026-01-08",
+      "kilometraje_servicio": 88600,
+      "tipo": "preventivo",
+      "servicios": [
+        "Alineación y balanceo",
+        "Rotación de llantas",
+        "Inspección de suspensión"
+      ],
+      "costo_mxn": 3900,
+      "taller": "Taller Metropolitano CDMX",
+      "tecnico": "Roberto Castillo",
+      "notas": "Desgaste parejo en eje direccional. Presión calibrada a 110 PSI.",
+      "proximo_servicio_fecha": "2026-04-08",
+      "proximo_servicio_km": 103600
+    },
+    {
+      "id": "camion-02-mnt-02",
+      "fecha": "2026-03-19",
+      "kilometraje_servicio": 101800,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de filtro de aire",
+        "Revisión de secador de aire",
+        "Limpieza de inyectores"
+      ],
+      "costo_mxn": 4650,
+      "taller": "Servicio Pesado Monterrey",
+      "tecnico": "Fernando Morales",
+      "notas": "Mejor respuesta de aceleración y reducción de humo en arranque en frío.",
+      "proximo_servicio_fecha": "2026-06-17",
+      "proximo_servicio_km": 116800
+    },
+    {
+      "id": "camion-02-mnt-03",
+      "fecha": "2026-06-12",
+      "kilometraje_servicio": 117100,
+      "tipo": "correctivo",
+      "servicios": [
+        "Cambio de clutch (embrague)",
+        "Rectificado de volante motor"
+      ],
+      "costo_mxn": 22850,
+      "taller": "Taller Industrial Guadalajara",
+      "tecnico": "Arturo Delgado",
+      "notas": "Patina en cambios altos con carga completa. Se instaló kit reforzado.",
+      "proximo_servicio_fecha": "2026-09-10",
+      "proximo_servicio_km": 132100
+    },
+    {
+      "id": "camion-02-mnt-04",
+      "fecha": "2026-08-13",
+      "kilometraje_servicio": 127000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Mantenimiento de sistema de enfriamiento",
+        "Cambio de anticongelante",
+        "Revisión de mangueras"
+      ],
+      "costo_mxn": 3600,
+      "taller": "Base Operativa Querétaro",
+      "tecnico": "Alejandro Vargas",
+      "notas": "Radiador limpio, termostato operando en rango normal (85-92 °C).",
+      "proximo_servicio_fecha": "2026-11-11",
+      "proximo_servicio_km": 142000
+    },
+    {
+      "id": "camion-02-mnt-05",
+      "fecha": "2026-10-29",
+      "kilometraje_servicio": 139000,
+      "tipo": "preventivo",
+      "servicios": [
+        "Cambio de aceite",
+        "Cambio de filtro de aceite",
+        "Cambio de filtro de diésel"
+      ],
+      "costo_mxn": 5000,
+      "taller": "Taller Central Norte",
+      "tecnico": "Carlos Mendoza",
+      "notas": "Aceite sintético 15W-40. Niveles y presión de motor dentro de parámetro.",
+      "proximo_servicio_fecha": "2027-01-27",
+      "proximo_servicio_km": 154000
+    }
+  ]
+}
